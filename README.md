@@ -16,6 +16,12 @@ Each guide answers four questions before any code:
 | 04 | [Know when your automations die](guides/diy-04-know-when-automations-die.md) | Online stores, teams running bots and integrations, agencies | A heartbeat board and one push when something stops, before your customer notices |
 | 05 | [The token that dies in silence](guides/diy-05-the-token-that-dies-in-silence.md) | Agencies, dev shops, IT and security teams | An inventory of keys, tokens, certificates and domains with dates, so nothing expires unnoticed |
 
+**Em português:**
+
+| # | Guia | Para quem | O que resolve |
+|---|---|---|---|
+| 06 | [Um estúdio de vídeo grátis no seu PC](guides/pt/diy-06-estudio-de-video-gratis.md) | Pequenas empresas, agências, social medias, criadores que não querem aparecer | Cinco ferramentas grátis e de código aberto (Stable Diffusion XL, WanGP, Chatterbox pt-BR, Whisper, FFmpeg) fazendo vídeo curto animado e narrado no seu Windows |
+
 ## Start here
 1. Read [docs/SETUP.md](docs/SETUP.md): what to have on your machine before any guide (about 15 minutes).
 2. Pick the guide whose "Who uses this in the market" matches your business or your client.
@@ -34,7 +40,8 @@ Using a coding agent that reads the repository? Point it at [AGENTS.md](AGENTS.m
 
 ## Repository layout
 ```
-guides/     the five guides (DIY 01 to 05)
+guides/     the guides in English (DIY 01 to 05)
+guides/pt/  guides in Portuguese (DIY 06)
 docs/       SETUP.md: what to install before you start
 AGENTS.md   instructions for an AI agent that guides a person through a guide
 scripts/    check_guides.py: checks that every guide keeps the required sections
