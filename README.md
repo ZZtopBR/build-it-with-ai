@@ -21,6 +21,8 @@ Each guide answers four questions before any code:
 | # | Guia | Para quem | O que resolve |
 |---|---|---|---|
 | 06 | [Um estúdio de vídeo grátis no seu PC](guides/pt/diy-06-estudio-de-video-gratis.md) | Pequenas empresas, agências, social medias, criadores que não querem aparecer | Cinco ferramentas grátis e de código aberto (Stable Diffusion XL, WanGP, Chatterbox pt-BR, Whisper, FFmpeg) fazendo vídeo curto animado e narrado no seu Windows |
+| 07 | [Servidor do Google para o seu app, sem susto na fatura](guides/pt/diy-07-servidor-google.md) | Pequenas empresas, consultorias e freelancers que entregam app para cliente | Firebase em quatro passos: plano sem custo, login e banco de dados, regras para cada usuário ver só o que é dele, e teto de gasto com corte automático antes do plano pago |
+| 08 | [O ambiente para entregar app Android, no seu PC](guides/pt/diy-08-ambiente-app-android.md) | Consultorias, freelancers e pequenas empresas que querem app próprio | Git, Android Studio, Flutter e uma IA que roda comandos, conferidos pelo flutter doctor, num Windows que compila de primeira |
 
 ## Start here
 1. Read [docs/SETUP.md](docs/SETUP.md): what to have on your machine before any guide (about 15 minutes).
@@ -41,7 +43,7 @@ Using a coding agent that reads the repository? Point it at [AGENTS.md](AGENTS.m
 ## Repository layout
 ```
 guides/     the guides in English (DIY 01 to 05)
-guides/pt/  guides in Portuguese (DIY 06)
+guides/pt/  guides in Portuguese (DIY 06 to 08)
 docs/       SETUP.md: what to install before you start
 AGENTS.md   instructions for an AI agent that guides a person through a guide
 scripts/    check_guides.py: checks that every guide keeps the required sections
